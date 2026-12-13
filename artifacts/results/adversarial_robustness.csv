@@ -1,0 +1,26 @@
+attack_key,attack_name,model,samples_tested,clean_recall,attack_recall,evasion_rate_asr,avg_confidence_drop,retention_ratio
+synonym_paraphrase,Synonym / Paraphrase Substitution,Text-Only Logistic Regression,250,0.988,0.984,0.004,0.0287,0.996
+synonym_paraphrase,Synonym / Paraphrase Substitution,Multi-View Logistic Regression,250,0.972,0.968,0.0041,0.0203,0.9959
+synonym_paraphrase,Synonym / Paraphrase Substitution,Text-Only XGBoost,250,0.988,0.964,0.0243,0.046,0.9757
+synonym_paraphrase,Synonym / Paraphrase Substitution,Multi-View XGBoost,250,0.976,0.968,0.0082,0.012,0.9918
+synonym_paraphrase,Synonym / Paraphrase Substitution,Multi-View Linear SVM,250,0.972,0.968,0.0041,0.0221,0.9959
+leetspeak_obfuscation,Character Obfuscation (Leetspeak),Text-Only Logistic Regression,250,0.988,0.988,0.0,0.0,1.0
+leetspeak_obfuscation,Character Obfuscation (Leetspeak),Multi-View Logistic Regression,250,0.972,0.972,0.0,0.0015,1.0
+leetspeak_obfuscation,Character Obfuscation (Leetspeak),Text-Only XGBoost,250,0.988,0.988,0.0,0.0002,1.0
+leetspeak_obfuscation,Character Obfuscation (Leetspeak),Multi-View XGBoost,250,0.976,0.976,0.0,0.0017,1.0
+leetspeak_obfuscation,Character Obfuscation (Leetspeak),Multi-View Linear SVM,250,0.972,0.972,0.0,0.0024,1.0
+spacing_injection,Spacing & Zero-Width Evasion,Text-Only Logistic Regression,250,0.988,0.988,0.0,0.0014,1.0
+spacing_injection,Spacing & Zero-Width Evasion,Multi-View Logistic Regression,250,0.972,0.972,0.0,0.0009,1.0
+spacing_injection,Spacing & Zero-Width Evasion,Text-Only XGBoost,250,0.988,0.988,0.0,0.0005,1.0
+spacing_injection,Spacing & Zero-Width Evasion,Multi-View XGBoost,250,0.976,0.976,0.0,0.0003,1.0
+spacing_injection,Spacing & Zero-Width Evasion,Multi-View Linear SVM,250,0.972,0.972,0.0,0.0013,1.0
+benign_ham_padding,Benign Word Padding (Bayesian Poisoning),Text-Only Logistic Regression,250,0.988,0.944,0.0445,0.0925,0.9555
+benign_ham_padding,Benign Word Padding (Bayesian Poisoning),Multi-View Logistic Regression,250,0.972,0.964,0.0082,0.0221,0.9918
+benign_ham_padding,Benign Word Padding (Bayesian Poisoning),Text-Only XGBoost,250,0.988,0.976,0.0121,0.0125,0.9879
+benign_ham_padding,Benign Word Padding (Bayesian Poisoning),Multi-View XGBoost,250,0.976,0.968,0.0082,0.0262,0.9918
+benign_ham_padding,Benign Word Padding (Bayesian Poisoning),Multi-View Linear SVM,250,0.972,0.956,0.0165,0.0544,0.9835
+combined_evasion,Combined Multi-Technique Evasion,Text-Only Logistic Regression,250,0.988,0.912,0.0769,0.1308,0.9231
+combined_evasion,Combined Multi-Technique Evasion,Multi-View Logistic Regression,250,0.972,0.948,0.0247,0.0438,0.9753
+combined_evasion,Combined Multi-Technique Evasion,Text-Only XGBoost,250,0.988,0.948,0.0405,0.0589,0.9595
+combined_evasion,Combined Multi-Technique Evasion,Multi-View XGBoost,250,0.976,0.96,0.0164,0.0429,0.9836
+combined_evasion,Combined Multi-Technique Evasion,Multi-View Linear SVM,250,0.972,0.94,0.0329,0.0824,0.9671
